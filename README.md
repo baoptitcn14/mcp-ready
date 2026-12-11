@@ -2,7 +2,9 @@
 
 **MCP Ready** is a 100% local-first Figma plugin (supporting both **Design Mode** and **Dev Mode**) that audits Figma designs for AI handoff readiness, bootstraps clean Figma Variables, and exports a deterministic **Context Pack** for AI coding tools like Cursor, Claude Code, Codex, Windsurf, and Antigravity.
 
+- **Figma Community:** https://www.figma.com/community/plugin/1713074440594277912/mcp-ready-ai-context-pack-design-tokens
 - **Product Page:** https://baoptitcn14.github.io/mcp-ready/
+- **Pro License Checkout:** https://buy.polar.sh/polar_cl_uyaVBsTiDhfctrveR6prEQl06YQKLr7qxBABx3oiQmx
 - **Privacy Policy:** [PRIVACY.md](./PRIVACY.md) (https://baoptitcn14.github.io/mcp-ready/#privacy)
 
 ---
