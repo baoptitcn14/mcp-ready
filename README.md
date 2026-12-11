@@ -7,6 +7,8 @@
 - **Pro License Checkout:** https://buy.polar.sh/polar_cl_uyaVBsTiDhfctrveR6prEQl06YQKLr7qxBABx3oiQmx
 - **Privacy Policy:** [PRIVACY.md](./PRIVACY.md) (https://baoptitcn14.github.io/mcp-ready/#privacy)
 
+![MCP Ready Demo — 511-layer Figma file to 96% visual fidelity in one pass](./assets/mcp-ready-demo.gif)
+
 ---
 
 ## Why MCP Ready?
