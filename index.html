@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCP Ready — Figma to AI Context Pack &amp; Design Tokens</title>
+  <meta name="description" content="100% local-first Figma plugin to audit handoff readiness, bootstrap Variables, and export an AI-ready Context Pack for Cursor and Claude Code.">
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-soft: #1e293b;
+      --border: rgba(148, 163, 184, 0.2);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --pink: #f472b6;
+      --green: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.16), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 24px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 10px; }
+    .badge {
+      font-size: 0.75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px;
+      background: rgba(59, 130, 246, 0.18); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.35);
+    }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 64px 0 48px; text-align: center; }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 0 0 18px; letter-spacing: -0.02em; }
+    .gradient {
+      background: linear-gradient(95deg, var(--pink), var(--accent));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .lead { max-width: 680px; margin: 0 auto 28px; color: var(--muted); font-size: 1.12rem; }
+    .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 10px; font-weight: 600;
+      text-decoration: none; font-size: 0.98rem;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--surface-soft); color: var(--text); border: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin: 40px 0; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    section { padding: 36px 0; border-top: 1px solid var(--border); }
+    h2 { margin: 0 0 16px; font-size: 1.55rem; }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .price-tag { font-size: 2rem; font-weight: 700; margin: 8px 0 14px; }
+    ul { padding-left: 18px; color: var(--muted); margin: 0; }
+    li { margin-bottom: 6px; }
+    .privacy-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 26px; color: var(--muted); }
+    .privacy-box strong { color: var(--text); }
+    footer { padding: 32px 0 48px; color: var(--muted); font-size: 0.9rem; text-align: center; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span>&lt;/&gt; MCP Ready</span>
+        <span class="badge">Figma &amp; Dev Mode</span>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <h1>Turn any Figma file into an <span class="gradient">AI-ready Context Pack</span></h1>
+        <p class="lead">
+          100% local-first Figma plugin. Audit handoff readiness (0–100), bootstrap clean Variables, and export visual specs, deduplicated PNG/SVG assets, and Tailwind v4 tokens for Cursor &amp; Claude Code.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#pricing">Get Pro License ($19)</a>
+          <a class="btn btn-secondary" href="https://github.com/baoptitcn14/mcp-ready">GitHub &amp; Docs</a>
+        </div>
+      </div>
+
+      <div id="features" class="grid">
+        <article class="card">
+          <h3>0–100 Readiness Audit</h3>
+          <p>Checks Variables, CIELAB ΔE₇₆ color matches, Auto Layout, naming, component integrity, and MCP token budget.</p>
+        </article>
+        <article class="card">
+          <h3>Visual + Exact-Spec Pack</h3>
+          <p>Exports <code>DESIGN_CONTEXT.md</code> with <code>@x,y</code> order, gradients, inline color <code>spans</code>, and Google Fonts links.</p>
+        </article>
+        <article class="card">
+          <h3>Deduplicated Real Assets</h3>
+          <p>Exports full <code>preview.png</code> plus SHA-256 deduplicated, contextually named PNGs and sanitized SVGs.</p>
+        </article>
+        <article class="card">
+          <h3>Bootstrap Variables</h3>
+          <p>Generates clean color, spacing, and radius Variables into your Figma file while filtering blur-blob &amp; sub-pixel noise.</p>
+        </article>
+      </div>
+
+      <section id="pricing">
+        <h2>Simple One-Time Pricing</h2>
+        <div class="pricing">
+          <div class="card">
+            <h3>Free</h3>
+            <div class="price-tag">$0</div>
+            <ul>
+              <li>Selection audit (0–100 score) &amp; Zoom-to-layer</li>
+              <li>Semantic layer auto-rename</li>
+              <li>Markdown Context Pack up to 250 layers</li>
+              <li>Up to 3 Lite Component Maps per page</li>
+            </ul>
+          </div>
+          <div class="card" style="border-color: rgba(59, 130, 246, 0.55);">
+            <h3>Pro (Solo Dev)</h3>
+            <div class="price-tag">$19 <span style="font-size: 0.9rem; font-weight: 500; color: var(--muted);">one-time</span></div>
+            <ul>
+              <li>Unlimited layers &amp; full-page audits</li>
+              <li>Full ZIP export + <code>tokens.css</code> &amp; <code>tailwind-theme.css</code></li>
+              <li>Bootstrap Variables &amp; selective bulk fixes</li>
+              <li>Unlimited Component Maps + JSON import/export</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <h2>Privacy Policy</h2>
+        <div class="privacy-box">
+          <p><strong>100% Local Design Processing:</strong> MCP Ready runs all design audits, variable bootstrapping, SVG sanitization, and Context Pack exports locally inside Figma's plugin sandbox. No Figma files, layer names, text, or images ever leave your computer.</p>
+          <p><strong>License Key Validation:</strong> Network access is used solely when you manually submit a Pro license key to verify it via Polar (<code>https://api.polar.sh/v1/customer-portal/license-keys/validate</code>). Only the key and public product IDs are sent; a local validation receipt is cached in <code>figma.clientStorage</code> for offline use.</p>
+          <p><strong>Zero Telemetry:</strong> No third-party analytics, tracking scripts, or ads are included.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      MCP Ready &middot; Built for Figma &amp; AI Coding Workflows &middot; <a href="https://github.com/baoptitcn14/mcp-ready/blob/main/PRIVACY.md" style="color: #93c5fd;">PRIVACY.md</a>
+    </footer>
+  </div>
+</body>
+</html>
